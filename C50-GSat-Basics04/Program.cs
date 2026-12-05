@@ -1,7 +1,15 @@
-﻿class Program
+﻿using System;
+
+class Program
 {
     static void Main(string[] args)
     {
-       
+        #region Q1
+        //Create a one-dimensional array double[] prices with the values 25.5, 40.0, 33.75. Print 
+        //the second price(index 1).
+
+        double[] arr = { 25.5, 40.0, 33.75 };
+        Console.WriteLine(arr[1]);
+        #endregion
     }
 }
