@@ -1,6 +1,8 @@
 ﻿using System;
 using System.ComponentModel;
 using System.Linq;
+using System.Reflection;
+using static System.Net.Mime.MediaTypeNames;
 using static System.Runtime.InteropServices.JavaScript.JSType;
 
 class Program
@@ -83,6 +85,22 @@ class Program
         ReplaceArray(ref prices);
         Console.WriteLine(prices.Length);
         #endregion
+
+        #region Q9
+        //Write a method bool TryGetPrice(string title, out double price) that returns true and sets
+        //price to 25.5 if title is "Clean Code", otherwise returns false and sets price to 0.Call it
+        //1
+        //and print the price if found
+        //Write a method PrintBookInfo(string title, int pages = 300) where pages is optional.Call
+        //it once with only a title, and once passing both a title and pages. 
+
+        if (TryGetPrice("Clean Code", out double price))
+        {
+            Console.WriteLine($"Price: {price}");
+        }
+
+        #endregion
+
     }
 
 
@@ -114,6 +132,18 @@ class Program
     {
         prices = new double[] { 10.0, 12.5, 15.0 };
     }
-
+    public static bool TryGetPrice(string title, out double price)
+    {
+        if (title == "Clean Code")
+        {
+            price = 25.5;
+            return true;
+        }
+        else
+        {
+            price = 0;
+            return false;
+        }
+    }
 
 }
