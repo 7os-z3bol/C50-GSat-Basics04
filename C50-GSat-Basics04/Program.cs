@@ -94,15 +94,17 @@ class Program
         //Write a method PrintBookInfo(string title, int pages = 300) where pages is optional.Call
         //it once with only a title, and once passing both a title and pages. 
 
-        if (TryGetPrice("Clean Code", out double price))
-        {
-            Console.WriteLine($"Price: {price}");
-        }
+        //if (TryGetPrice("Clean Code", out double price))
+        //{
+        //    Console.WriteLine($"Price: {price}");
+        //}
 
-        // Optional Parameter
-        PrintBookInfo("Clean Code");
-
-        PrintBookInfo("Refactoring", 450);
+        //// Optional Parameter
+        //PrintBookInfo("Clean Code");
+        //PrintBookInfo("Refactoring", 450);
+        #endregion
+        #region Q10
+        PrintBookInfo(pages: 450, title: "Refactoring");
         #endregion
 
 
@@ -152,10 +154,10 @@ class Program
             return false;
         }
     }
-        public static void PrintBookInfo(string title, int pages = 300)
-        {
-            Console.WriteLine($"Title: {title}, Pages: {pages}");
-        }
+    public static void PrintBookInfo(string title, int pages = 300)
+    {
+        Console.WriteLine($"Title: {title}, Pages: {pages}");
+    }
 
        
 }
