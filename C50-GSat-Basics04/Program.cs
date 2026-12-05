@@ -35,7 +35,21 @@ class Program
         #endregion
 
         #region Q4
-        PrintBookTitle("Clean Code"); 
+        //PrintBookTitle("Clean Code"); 
+        #endregion
+
+        #region Q5
+        //Write a method AddBonusPages(int pages) that adds 50 to pages. Call it with a variable
+        //int pages = 400; and print pages afterward. What do you expect to see, and why? 
+        
+        int pages = 400;
+        AddBonusPages(pages);
+        Console.WriteLine(pages);
+
+        //Expected value: 450. The method AddBonusPages takes an integer parameter pages,
+        //which is a copy of the original variable.
+        //When you modify pages inside the method, it does not affect the original variable in Main.
+        //To modify the original variable, you would need to pass it by reference using the ref keyword.
         #endregion
     }
 
@@ -48,5 +62,9 @@ class Program
     public static void PrintBookTitle(string title)
     {
         Console.WriteLine($"Book Title: {title}");
+    }
+    public static void AddBonusPages(int pages)
+    {
+        pages += 50;
     }
 }
