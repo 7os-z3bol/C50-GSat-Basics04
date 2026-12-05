@@ -31,7 +31,11 @@ class Program
         //Write a method called PrintWelcomeMessage that takes no parameters and prints
         // "Welcome to the Library!".Call it from Main.
 
-        PrintWelcomeMessage(); 
+        //PrintWelcomeMessage();
+        #endregion
+
+        #region Q4
+        PrintBookTitle("Clean Code"); 
         #endregion
     }
 
@@ -41,4 +45,8 @@ class Program
         Console.WriteLine("Welcome to the Library!");
     }
 
+    public static void PrintBookTitle(string title)
+    {
+        Console.WriteLine($"Book Title: {title}");
+    }
 }
