@@ -41,15 +41,23 @@ class Program
         #region Q5
         //Write a method AddBonusPages(int pages) that adds 50 to pages. Call it with a variable
         //int pages = 400; and print pages afterward. What do you expect to see, and why? 
-        
-        int pages = 400;
-        AddBonusPages(pages);
-        Console.WriteLine(pages);
+
+        //int pages = 400;
+        //AddBonusPages(pages);
+        //Console.WriteLine(pages);
 
         //Expected value: 450. The method AddBonusPages takes an integer parameter pages,
         //which is a copy of the original variable.
         //When you modify pages inside the method, it does not affect the original variable in Main.
         //To modify the original variable, you would need to pass it by reference using the ref keyword.
+        #endregion
+
+        #region Q6
+
+        double[] prices = { 25.5, 40.0 };
+        ApplyDiscount(prices);
+        Console.WriteLine(prices[0]);
+
         #endregion
     }
 
@@ -67,4 +75,10 @@ class Program
     {
         pages += 50;
     }
+
+    public static void ApplyDiscount(double[] prices)
+    {
+        prices[0] -= 5;
+    }
+
 }
