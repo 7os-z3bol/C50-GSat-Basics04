@@ -99,7 +99,12 @@ class Program
             Console.WriteLine($"Price: {price}");
         }
 
+        // Optional Parameter
+        PrintBookInfo("Clean Code");
+
+        PrintBookInfo("Refactoring", 450);
         #endregion
+
 
     }
 
@@ -132,6 +137,8 @@ class Program
     {
         prices = new double[] { 10.0, 12.5, 15.0 };
     }
+
+    //9
     public static bool TryGetPrice(string title, out double price)
     {
         if (title == "Clean Code")
@@ -145,5 +152,11 @@ class Program
             return false;
         }
     }
+        public static void PrintBookInfo(string title, int pages = 300)
+        {
+            Console.WriteLine($"Title: {title}, Pages: {pages}");
+        }
 
+       
 }
+
